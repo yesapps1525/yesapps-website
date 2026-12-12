@@ -26,3 +26,11 @@ th { background: #FBF4E4; }
 .links { display: grid; gap: 10px; margin-top: 28px; }
 .links a { display: block; background: #fff; border-radius: 16px; padding: 16px 18px; font-weight: 600; text-decoration: none; color: var(--text); }
 footer { max-width: 760px; margin: 0 auto; padding: 0 20px 40px; color: var(--muted); font-size: 14px; }
+
+/* Legal pages */
+.legal p, .legal li { text-align: justify; }
+.legal .caps { font-size: 14px; letter-spacing: .1px; }
+.toc { display: block; margin: 24px 0; background: #fff; border-radius: 18px; padding: 18px 22px; font-size: 15px; }
+.toc ol { margin: 8px 0 0; columns: 2; column-gap: 28px; }
+.toc a { text-decoration: none; }
+@media (max-width: 600px) { .toc ol { columns: 1; } .legal p, .legal li { text-align: left; } }
