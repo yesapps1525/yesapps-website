@@ -34,3 +34,12 @@ footer { max-width: 760px; margin: 0 auto; padding: 0 20px 40px; color: var(--mu
 .toc ol { margin: 8px 0 0; columns: 2; column-gap: 28px; }
 .toc a { text-decoration: none; }
 @media (max-width: 600px) { .toc ol { columns: 1; } .legal p, .legal li { text-align: left; } }
+
+/* Arabic pages (dir="rtl") */
+[dir="rtl"] body, [dir="rtl"] { font-family: system-ui, "Segoe UI", Tahoma, sans-serif; }
+[dir="rtl"] nav { margin-left: 0; margin-right: auto; }
+[dir="rtl"] ol, [dir="rtl"] ul { padding-left: 0; padding-right: 22px; }
+[dir="rtl"] th, [dir="rtl"] td { text-align: right; }
+@media (max-width: 600px) { [dir="rtl"] .legal p, [dir="rtl"] .legal li { text-align: right; } }
+.lang-note { background: #fff; border-radius: 14px; padding: 12px 16px; font-size: 14px; color: var(--muted); }
+ol.ar-letters { list-style: none; }
