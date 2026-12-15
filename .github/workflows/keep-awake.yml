@@ -1,7 +1,7 @@
 # Keeps the Yes app's database awake.
 # The free Supabase plan pauses a project after 7 days with no activity. Once a day this job
-# asks the database one tiny question, which counts as activity. It reads nothing private:
-# the database's safety rules (RLS) give a signed-out visitor an empty answer.
+# asks the database one tiny question (list the private photo storage), which counts as activity.
+# It reads nothing private: the database's safety rules (RLS) give a signed-out visitor an empty list.
 # If the check fails, GitHub emails the account owner. If Supabase is paused anyway:
 # supabase.com -> the project -> "Restore project" (nothing is lost).
 name: Keep the app database awake
@@ -30,8 +30,10 @@ jobs:
           SUPABASE_KEY: sb_publishable__2-luTdL7CqPgKc_v47sLQ_xDkcnmO4
         run: |
           code=$(curl -s -o /dev/null -w '%{http_code}' --retry 3 --retry-delay 30 --retry-all-errors \
-            "$SUPABASE_URL/rest/v1/profiles?select=id&limit=1" \
-            -H "apikey: $SUPABASE_KEY" -H "User-Agent: yes-keep-awake")
+            -X POST "$SUPABASE_URL/storage/v1/object/list/photos" \
+            -H "apikey: $SUPABASE_KEY" -H "Authorization: Bearer $SUPABASE_KEY" \
+            -H "Content-Type: application/json" -H "User-Agent: yes-keep-awake" \
+            -d '{"prefix":"","limit":1}')
           echo "Database answered with HTTP $code"
           if [ "$code" != "200" ]; then
             echo "::error::The database did not answer. It may be paused: open supabase.com and press Restore project."
