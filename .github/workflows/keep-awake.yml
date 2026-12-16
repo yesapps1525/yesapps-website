@@ -25,9 +25,9 @@ jobs:
     steps:
       - name: Ask the database one tiny question
         env:
-          SUPABASE_URL: https://ufddnunlnlgoijdbmrup.supabase.co
+          SUPABASE_URL: https://latvfvrmwihonnxqgzif.supabase.co
           # The public "publishable" key: the same one built into the app, made to be public.
-          SUPABASE_KEY: sb_publishable__2-luTdL7CqPgKc_v47sLQ_xDkcnmO4
+          SUPABASE_KEY: sb_publishable_UkO9T9_99q7TK-K1c8W0Ww_IfxIWDU3
         run: |
           code=$(curl -s -o /dev/null -w '%{http_code}' --retry 3 --retry-delay 30 --retry-all-errors \
             -X POST "$SUPABASE_URL/storage/v1/object/list/photos" \
