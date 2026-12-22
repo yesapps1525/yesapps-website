@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yes Apps — Yes Marriage and Yes VIP</title>
-<meta name="description" content="Yes Apps makes simple, safe and respectful apps. Yes Marriage is for people who are ready to marry. Yes VIP is a private circle for serious marriage.">
+<title>Yes Apps — Yes Marriage, Yes VIP and Yes Royal</title>
+<meta name="description" content="Yes Apps makes simple, safe and respectful apps. Yes Marriage is for people who are ready to marry. Yes VIP is a private circle for serious marriage. Yes Royal is the most exclusive circle.">
 <link rel="icon" href="favicon.png">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap');
@@ -31,6 +31,16 @@ main { max-width:960px; margin:0 auto; padding:0 22px 56px; }
 .app .tag { font:600 16px Outfit, sans-serif; color:var(--dark); margin:2px 0 8px; }
 .app p { margin:0; color:var(--muted); font-size:15px; }
 .app .go { display:inline-block; margin-top:14px; background:var(--gold); color:#fff; font-weight:600; padding:10px 18px; border-radius:12px; font-size:15px; }
+/* Yes Royal: burgundy and gold, the full width under the other two */
+.app.royal { background:#2A0A12; color:#F5EBDD; border:1px solid #5C2233; box-shadow:0 12px 34px rgba(42,10,18,.3); }
+.app.royal:hover { box-shadow:0 16px 40px rgba(42,10,18,.42); }
+.app.royal img { border:1px solid #5C2233; box-shadow:0 8px 20px rgba(0,0,0,.45); }
+@media (min-width:760px){ .app.royal { grid-column:1 / -1; } }
+.royal h2 { font:500 28px 'Playfair Display', serif; color:#F5EBDD; }
+.royal .tag { font:500 16px 'Playfair Display', serif; color:#D4AF5F; }
+.royal p { color:#C4AFA6; }
+.royal .go { background:#D4AF5F; color:#2A0A12; }
+.royal .price { display:block; margin-top:10px; font-size:13px; color:#C4AFA6; }
 /* Yes VIP: onyx and ivory */
 .app.vip { background:#0E0E10; color:#ECE6DA; border:1px solid #2E2E33; box-shadow:0 12px 34px rgba(14,14,16,.28); }
 .app.vip:hover { box-shadow:0 16px 40px rgba(14,14,16,.38); }
@@ -87,6 +97,16 @@ footer .copy { margin-right:auto; }
         <p>Meet only Yes VIP members, with an ID check by our team and a personal matchmaker who is a real person. You choose who sees your photos.</p>
         <span class="go">Apply for Yes VIP →</span>
         <span class="price">$99.99 a month or $999.99 a year · apply first, pay only after you are accepted</span>
+      </div>
+    </a>
+    <a class="app royal" href="/royal">
+      <img src="royal-logo.png" alt="Yes Royal logo">
+      <div>
+        <h2>Yes Royal</h2>
+        <div class="tag">Meet people of your standing.</div>
+        <p>The most exclusive circle for marriage. Every member is personally approved by our team and has their ID checked, with a personal matchmaker who is a real person.</p>
+        <span class="go">Join the Yes Royal waiting list →</span>
+        <span class="price">$499.99 a month or $4,999.99 a year · join the waiting list now, pay only after you are accepted</span>
       </div>
     </a>
   </section>
