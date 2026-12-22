@@ -1,0 +1,15 @@
+{
+  "short_name": "Yes Marriage",
+  "name": "Yes Marriage — Not dating. Marrying.",
+  "description": "For people who are serious about marriage.",
+  "icons": [
+    { "src": "/marriage/logo192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "/marriage/logo512.png", "type": "image/png", "sizes": "512x512" }
+  ],
+  "start_url": "/marriage/",
+  "scope": "/marriage/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#FFFFFF",
+  "background_color": "#FFFFFF"
+}
